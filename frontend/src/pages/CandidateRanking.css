@@ -1,0 +1,470 @@
+
+.ranking-page {
+    min-height: 100vh;
+    background: #090909;
+    color: #f5f5f5;
+    display: flex;
+    font-family: "DM Sans", sans-serif;
+  }
+  
+  .ranking-sidebar {
+    width: 245px;
+    position: fixed;
+    inset: 0 auto 0 0;
+    padding: 28px 18px;
+    background: #101010;
+    border-right: 1px solid #262626;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .ranking-logo {
+    font-size: 19px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 48px;
+  }
+  
+  .ranking-logo > span {
+    background: #ed252d;
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+  }
+  
+  .ranking-logo b {
+    color: #ed252d;
+  }
+  
+  .ranking-menu-label,
+  .ranking-header p,
+  .ranking-section-heading p {
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 1.4px;
+    font-weight: 800;
+  }
+  
+  .ranking-menu-label {
+    margin: 0 0 15px 10px;
+  }
+  
+  .ranking-sidebar a {
+    color: #999;
+    text-decoration: none;
+    padding: 13px;
+    margin-bottom: 6px;
+    border-radius: 7px;
+    font-size: 12px;
+  }
+  
+  .ranking-sidebar a:hover,
+  .ranking-sidebar a.active {
+    color: white;
+    background: #301416;
+    border-left: 3px solid #ed252d;
+  }
+  
+  .ranking-sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #292929;
+    padding-top: 15px;
+  }
+  
+  .ranking-main {
+    margin-left: 245px;
+    width: calc(100% - 245px);
+    padding: 30px 38px;
+  }
+  
+  .ranking-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #252525;
+    padding-bottom: 22px;
+  }
+  
+  .ranking-header p {
+    margin: 0 0 6px;
+  }
+  
+  .ranking-header h1 {
+    font-size: 25px;
+    margin: 0;
+  }
+  
+  .ranking-export-btn,
+  .ranking-sort,
+  .ranking-filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #171717;
+    color: #ddd;
+    border: 1px solid #333;
+    border-radius: 7px;
+    padding: 11px 13px;
+    font-size: 11px;
+  }
+  
+  .ranking-export-btn,
+  .ranking-sort {
+    cursor: pointer;
+  }
+  
+  .ranking-welcome {
+    margin: 27px 0;
+    padding: 27px;
+    border: 1px solid #512126;
+    border-radius: 12px;
+    background: radial-gradient(ellipse at 90% 20%, #451619, transparent 48%), #151010;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ff656c;
+  }
+  
+  .ranking-welcome span {
+    font-size: 9px;
+    letter-spacing: 1.4px;
+    font-weight: 800;
+  }
+  
+  .ranking-welcome h2 {
+    color: white;
+    font-size: 25px;
+    margin: 12px 0 7px;
+  }
+  
+  .ranking-welcome p {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.7;
+    max-width: 590px;
+  }
+  
+  .ranking-welcome > svg {
+    margin: 0 20px;
+    flex-shrink: 0;
+  }
+  
+  .ranking-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  
+  .ranking-stats > div {
+    padding: 19px;
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 10px;
+  }
+  
+  .ranking-stats span {
+    color: #999;
+    font-size: 11px;
+  }
+  
+  .ranking-stats h2 {
+    font-size: 26px;
+    margin: 10px 0 0;
+  }
+  
+  .ranking-list-section {
+    margin-top: 37px;
+  }
+  
+  .ranking-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 17px;
+  }
+  
+  .ranking-section-heading p {
+    color: #ed555d;
+    margin: 0 0 7px;
+  }
+  
+  .ranking-section-heading h2 {
+    font-size: 19px;
+    margin: 0;
+  }
+  
+  .ranking-section-heading > span {
+    color: #888;
+    font-size: 11px;
+  }
+  
+  .ranking-controls {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 17px;
+    flex-wrap: wrap;
+  }
+  
+  .ranking-search {
+    flex: 1;
+    min-width: 210px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 13px;
+    background: #111;
+    border: 1px solid #303030;
+    border-radius: 7px;
+    color: #888;
+  }
+  
+  .ranking-search input {
+    width: 100%;
+    padding: 12px 0;
+    background: transparent;
+    border: 0;
+    outline: 0;
+    color: white;
+    font-size: 11px;
+  }
+  
+  .ranking-filter select {
+    background: transparent;
+    color: #ddd;
+    border: 0;
+    outline: 0;
+    font-size: 11px;
+  }
+  
+  .ranking-filter option {
+    background: #151515;
+  }
+  
+  .ranking-candidate-card {
+    display: grid;
+    grid-template-columns: 35px 1.35fr 1fr 1.2fr 85px 110px 35px;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin-bottom: 11px;
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 10px;
+    transition: 0.2s;
+  }
+  
+  .ranking-candidate-card:hover {
+    border-color: #743137;
+  }
+  
+  .ranking-position {
+    color: #ff686f;
+    font-weight: 800;
+    font-size: 13px;
+    text-align: center;
+  }
+  
+  .ranking-person {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  
+  .ranking-avatar {
+    width: 37px;
+    height: 37px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #38191c;
+    color: #ff7d83;
+    font-weight: 800;
+  }
+  
+  .ranking-person h3 {
+    font-size: 12px;
+    margin: 0 0 4px;
+  }
+  
+  .ranking-person p,
+  .ranking-person > div > span {
+    display: block;
+    color: #888;
+    font-size: 9px;
+    margin: 0 0 4px;
+    overflow-wrap: anywhere;
+  }
+  
+  .ranking-candidate-details {
+    display: grid;
+    gap: 8px;
+    color: #999;
+    font-size: 10px;
+  }
+  
+  .ranking-candidate-details span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .ranking-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  
+  .ranking-skills span {
+    padding: 5px 7px;
+    background: #202020;
+    border-radius: 4px;
+    color: #bbb;
+    font-size: 9px;
+  }
+  
+  .ranking-score {
+    display: grid;
+    gap: 4px;
+    text-align: center;
+  }
+  
+  .ranking-score strong {
+    font-size: 18px;
+  }
+  
+  .ranking-score span {
+    color: #888;
+    font-size: 9px;
+  }
+  
+  .ranking-score .excellent { color: #59d99b; }
+  .ranking-score .good { color: #ffbf68; }
+  .ranking-score .average { color: #ff777d; }
+  
+  .ranking-status span {
+    display: inline-block;
+    padding: 6px 8px;
+    border-radius: 20px;
+    font-size: 9px;
+    white-space: nowrap;
+  }
+  
+  .ranking-status .shortlisted {
+    color: #65dfa0;
+    background: #183426;
+  }
+  
+  .ranking-status .under-review {
+    color: #ffc36d;
+    background: #382b19;
+  }
+  
+  .ranking-status .applied {
+    color: #83baff;
+    background: #1b2b3d;
+  }
+  
+  .ranking-view-btn {
+    width: 33px;
+    height: 33px;
+    display: grid;
+    place-items: center;
+    color: #ff747b;
+    border: 1px solid #512126;
+    border-radius: 7px;
+  }
+  
+  .ranking-empty {
+    padding: 40px;
+    text-align: center;
+    color: #888;
+    background: #111;
+    border-radius: 10px;
+  }
+  
+  .ranking-footer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 25px;
+    color: #888;
+    font-size: 10px;
+  }
+  
+  @media (max-width: 1150px) {
+    .ranking-candidate-card {
+      grid-template-columns: 30px 1.3fr 1fr 1fr 75px 35px;
+    }
+  
+    .ranking-status {
+      display: none;
+    }
+  }
+  
+  @media (max-width: 850px) {
+    .ranking-sidebar {
+      display: none;
+    }
+  
+    .ranking-main {
+      width: 100%;
+      margin-left: 0;
+      padding: 20px;
+    }
+  
+    .ranking-stats {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .ranking-candidate-card {
+      grid-template-columns: 30px 1fr 85px 35px;
+    }
+  
+    .ranking-candidate-details,
+    .ranking-skills {
+      grid-column: 2 / 4;
+    }
+  }
+  
+  @media (max-width: 520px) {
+    .ranking-header {
+      align-items: flex-start;
+      gap: 12px;
+      flex-direction: column;
+    }
+  
+    .ranking-welcome > svg {
+      display: none;
+    }
+  
+    .ranking-section-heading {
+      align-items: flex-start;
+      gap: 10px;
+      flex-direction: column;
+    }
+  
+    .ranking-controls > * {
+      width: 100%;
+    }
+  
+    .ranking-candidate-card {
+      grid-template-columns: 25px 1fr 35px;
+    }
+  
+    .ranking-score {
+      grid-column: 2;
+      text-align: left;
+    }
+  
+    .ranking-candidate-details,
+    .ranking-skills {
+      grid-column: 2 / 4;
+    }
+  }
+  

@@ -1,0 +1,455 @@
+
+.ai-analysis-page {
+    min-height: 100vh;
+    display: flex;
+    background: #090909;
+    color: #f5f5f5;
+    font-family: "DM Sans", sans-serif;
+  }
+  
+  .analysis-sidebar {
+    width: 245px;
+    position: fixed;
+    inset: 0 auto 0 0;
+    padding: 28px 18px;
+    background: #101010;
+    border-right: 1px solid #262626;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .analysis-logo {
+    font-size: 19px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 48px;
+  }
+  
+  .analysis-logo span {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    background: #ed252d;
+    border-radius: 9px;
+  }
+  
+  .analysis-logo b {
+    color: #ed252d;
+  }
+  
+  .analysis-sidebar > p,
+  .analysis-header > div:first-child > span,
+  .analysis-form-heading span,
+  .analysis-result-heading > div > span {
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 1.4px;
+    font-weight: 800;
+  }
+  
+  .analysis-sidebar > p {
+    margin: 0 0 15px 10px;
+  }
+  
+  .analysis-sidebar a {
+    padding: 13px;
+    margin-bottom: 6px;
+    border-radius: 7px;
+    color: #999;
+    text-decoration: none;
+    font-size: 12px;
+  }
+  
+  .analysis-sidebar a:hover,
+  .analysis-sidebar a.active {
+    color: white;
+    background: #301416;
+    border-left: 3px solid #ed252d;
+  }
+  
+  .analysis-sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #292929;
+    padding-top: 15px;
+  }
+  
+  .analysis-main {
+    width: calc(100% - 245px);
+    margin-left: 245px;
+    padding: 30px 38px;
+    max-width: 1500px;
+  }
+  
+  .analysis-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #252525;
+    padding-bottom: 22px;
+  }
+  
+  .analysis-header > div:first-child > span {
+    color: #ff656c;
+  }
+  
+  .analysis-header h1 {
+    font-size: 25px;
+    margin: 7px 0;
+  }
+  
+  .analysis-header p {
+    color: #999;
+    font-size: 12px;
+    margin: 0;
+  }
+  
+  .analysis-header-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #351518;
+    color: #ff656c;
+  }
+  
+  .analysis-intro {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin: 25px 0;
+    padding: 22px;
+    background: radial-gradient(ellipse at 90% 10%, #451619, transparent 48%), #151010;
+    border: 1px solid #512126;
+    border-radius: 11px;
+    color: #ff656c;
+  }
+  
+  .analysis-intro h2 {
+    color: white;
+    margin: 0 0 7px;
+    font-size: 17px;
+  }
+  
+  .analysis-intro p {
+    color: #aaa;
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 0;
+  }
+  
+  .analysis-form {
+    padding: 25px;
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 11px;
+    max-width: 900px;
+  }
+  
+  .analysis-form-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #292929;
+    margin-bottom: 20px;
+  }
+  
+  .analysis-form-heading h2,
+  .analysis-result-heading h2 {
+    margin: 0;
+    font-size: 18px;
+  }
+  
+  .analysis-input-group {
+    margin-bottom: 20px;
+  }
+  
+  .analysis-input-group > label:first-child {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #ccc;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 9px;
+  }
+  
+  .analysis-input-group > input,
+  .analysis-input-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    background: #191919;
+    border: 1px solid #333;
+    border-radius: 7px;
+    outline: none;
+    color: white;
+    font: inherit;
+    font-size: 12px;
+  }
+  
+  .analysis-input-group > input:focus,
+  .analysis-input-group textarea:focus {
+    border-color: #ed252d;
+  }
+  
+  .analysis-input-group textarea {
+    resize: vertical;
+    line-height: 1.7;
+  }
+  
+  .resume-upload-area {
+    min-height: 125px;
+    border: 1px dashed #664044;
+    border-radius: 9px;
+    background: #171112;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #ff7279;
+    cursor: pointer;
+  }
+  
+  .resume-upload-area strong {
+    font-size: 12px;
+    max-width: 90%;
+    overflow-wrap: anywhere;
+  }
+  
+  .resume-upload-area span {
+    color: #888;
+    font-size: 10px;
+  }
+  
+  .resume-upload-area input {
+    display: none;
+  }
+  
+  .run-analysis-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 14px;
+    border: 0;
+    border-radius: 7px;
+    background: #ed252d;
+    color: white;
+    font-weight: 800;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  
+  .run-analysis-btn:hover {
+    background: #c91d25;
+  }
+  
+  .run-analysis-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+  
+  .analysis-spinner {
+    animation: analysis-spin 1s linear infinite;
+  }
+  
+  @keyframes analysis-spin {
+    to { transform: rotate(360deg); }
+  }
+  
+  .analysis-results {
+    max-width: 900px;
+    margin-top: 35px;
+  }
+  
+  .analysis-result-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 17px;
+    color: #5bd99b;
+  }
+  
+  .analysis-result-heading > div > span {
+    color: #ed555d;
+  }
+  
+  .analysis-result-heading h2 {
+    margin: 7px 0;
+    color: white;
+  }
+  
+  .analysis-result-heading p {
+    color: #999;
+    font-size: 11px;
+  }
+  
+  .analysis-score-card {
+    padding: 25px;
+    background: radial-gradient(ellipse at 85% 10%, #421619, transparent 45%), #131010;
+    border: 1px solid #512126;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .analysis-score-card > div:first-child > span {
+    color: #ff777d;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+  
+  .analysis-score-card h2 {
+    font-size: 38px;
+    margin: 8px 0;
+  }
+  
+  .analysis-score-card p {
+    color: #999;
+    font-size: 10px;
+  }
+  
+  .analysis-score-circle {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    border: 7px solid #ed252d;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .analysis-score-circle strong {
+    font-size: 22px;
+  }
+  
+  .analysis-score-circle span {
+    color: #aaa;
+    font-size: 10px;
+  }
+  
+  .analysis-result-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 16px;
+  }
+  
+  .analysis-result-card {
+    padding: 21px;
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 10px;
+  }
+  
+  .result-card-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #5bd99b;
+    margin-bottom: 17px;
+  }
+  
+  .result-card-title h3 {
+    color: white;
+    font-size: 13px;
+    margin: 0;
+  }
+  
+  .missing-title {
+    color: #ff777d;
+  }
+  
+  .skill-result {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 0;
+    border-bottom: 1px solid #242424;
+    font-size: 11px;
+  }
+  
+  .skill-result:last-child {
+    border-bottom: 0;
+  }
+  
+  .skill-result.matched {
+    color: #65dca0;
+  }
+  
+  .skill-result.missing {
+    color: #ff777d;
+  }
+  
+  .analysis-summary {
+    margin-top: 16px;
+  }
+  
+  .analysis-summary > p {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  
+  .experience-result {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-top: 15px;
+    border-top: 1px solid #292929;
+    color: #aaa;
+    font-size: 11px;
+  }
+  
+  .experience-result strong {
+    color: white;
+  }
+  
+  .analysis-disclaimer {
+    color: #888;
+    font-size: 10px;
+    line-height: 1.7;
+    margin-top: 17px;
+  }
+  
+  @media (max-width: 850px) {
+    .analysis-sidebar {
+      display: none;
+    }
+  
+    .analysis-main {
+      width: 100%;
+      margin-left: 0;
+      padding: 20px;
+    }
+  }
+  
+  @media (max-width: 550px) {
+    .analysis-result-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .analysis-score-card {
+      align-items: flex-start;
+      gap: 15px;
+      flex-direction: column;
+    }
+  
+    .analysis-form {
+      padding: 17px;
+    }
+  
+    .analysis-intro {
+      padding: 17px;
+    }
+  }
+  

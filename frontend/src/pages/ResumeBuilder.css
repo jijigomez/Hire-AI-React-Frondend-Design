@@ -1,0 +1,225 @@
+
+.resume-builder {
+    min-height: 100vh;
+    background: #090909;
+    color: white;
+    padding: 30px 5%;
+    font-family: "DM Sans", sans-serif;
+  }
+  
+  .builder-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+  }
+  
+  .builder-header h2 {
+    font-size: 22px;
+  }
+  
+  .builder-header button {
+    background: #191919;
+    border: 1px solid #333;
+    color: white;
+    padding: 11px 17px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+  }
+  
+  .builder-header .download-btn,
+  .save-resume-btn {
+    background: #e32636;
+    border: none;
+  }
+  
+  .builder-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: start;
+  }
+  
+  .builder-form {
+    background: #111;
+    border: 1px solid #292929;
+    padding: 30px;
+    border-radius: 15px;
+  }
+  
+  .builder-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+  
+  .builder-title svg {
+    color: #f04452;
+  }
+  
+  .builder-title h1 {
+    font-size: 25px;
+    margin: 0;
+  }
+  
+  .builder-title p {
+    color: #999;
+    font-size: 13px;
+  }
+  
+  .form-section {
+    margin-bottom: 27px;
+  }
+  
+  .form-section h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+  
+  .form-section h3 svg {
+    color: #ed3948;
+  }
+  
+  .form-section input,
+  .form-section textarea {
+    width: 100%;
+    padding: 14px;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    outline: none;
+    box-sizing: border-box;
+    font-family: inherit;
+  }
+  
+  .form-section input:focus,
+  .form-section textarea:focus {
+    border-color: #e32636;
+  }
+  
+  .form-section textarea {
+    min-height: 110px;
+    resize: vertical;
+  }
+  
+  .save-resume-btn {
+    width: 100%;
+    padding: 15px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+  }
+  
+  .saved-message {
+    color: #63d99b;
+    font-size: 13px;
+  }
+  
+  .resume-preview {
+    position: sticky;
+    top: 20px;
+  }
+  
+  .preview-label {
+    color: #ed3948;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+  
+  .resume-paper {
+    background: white;
+    color: #222;
+    padding: 40px;
+    min-height: 750px;
+    border-radius: 5px;
+    box-shadow: 0 10px 40px #000;
+  }
+  
+  .resume-paper h1 {
+    font-size: 30px;
+    color: #b91c2b;
+    margin-bottom: 5px;
+  }
+  
+  .resume-paper h3 {
+    color: #555;
+    margin-top: 5px;
+  }
+  
+  .resume-paper h2 {
+    font-size: 15px;
+    border-bottom: 2px solid #b91c2b;
+    padding-bottom: 7px;
+    margin-top: 30px;
+  }
+  
+  .resume-paper p {
+    font-size: 13px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  
+  .contact-info {
+    color: #666;
+  }
+  
+  @media print {
+    body {
+      background: white !important;
+    }
+  
+    body * {
+      visibility: hidden;
+    }
+  
+    #resume-preview,
+    #resume-preview * {
+      visibility: visible;
+    }
+  
+    #resume-preview {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+    }
+  
+    .preview-label {
+      display: none;
+    }
+  
+    .resume-paper {
+      box-shadow: none;
+      border-radius: 0;
+      width: 100%;
+      box-sizing: border-box;
+    }
+  }
+  
+  @media (max-width: 900px) {
+    .builder-container {
+      grid-template-columns: 1fr;
+    }
+  
+    .resume-preview {
+      position: static;
+    }
+  
+    .builder-header {
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  }
+  
